@@ -1,0 +1,40 @@
+{
+  "name": "archiform",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node offline.mjs",
+    "preview": "vite preview",
+    "test": "vitest run src",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@playwright/test": "^1.66.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@techstark/opencv-js": "^4.10.0-release.1",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "dexie": "^4.4.7",
+    "dxf-parser": "^1.1.2",
+    "lucide-react": "^1.91.0",
+    "pdfjs-dist": "^5.4.624",
+    "prettier": "^3.10.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "tesseract.js": "^6.0.1",
+    "three": "^0.180.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12",
+    "zustand": "^5.1.0"
+  }
+}
